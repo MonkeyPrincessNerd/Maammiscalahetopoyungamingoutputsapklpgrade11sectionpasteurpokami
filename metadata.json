@@ -1,0 +1,6 @@
+{
+  "name": "Halaman Gamot - Digital Booklet",
+  "description": "Interactive digital booklet featuring 10 Philippine medicinal plants with editable names, details, preparations, precautions, and image management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
